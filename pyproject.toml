@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subprocess-traps"
+version = "0.1.0"
+description = "Scan Python for subprocess mistakes that hang, silently fail, or become shell injection"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+subprocess-traps = "subprocess_traps.cli:main"
+
+[tool.setuptools]
+packages = ["subprocess_traps"]
